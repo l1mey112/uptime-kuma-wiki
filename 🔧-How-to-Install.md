@@ -116,6 +116,10 @@ Features:
 #### AWS Terraform Module (Unofficial)
 
 Deployment template of uptime-kuma on AWS using Terraform: https://github.com/paliwalvimal/uptime-kuma-aws
+### Zenith Hosting 
+[![Deploy with Zenith](https://cdn.zenith.hosting/buttons/deploy-with-zenith.svg)](https://zenith.hosting/host/uptime-kuma?ref=gh)
+
+Deploy Uptime Kuma in one click without any hassle. We handle storage, backups, etc. 
 
 #### Home Assistant Add-on
 
